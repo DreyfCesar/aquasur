@@ -73,6 +73,9 @@
         ],
         "analyse": [
             "phpstan analyse"
+        ],
+        "pint": [
+            "pint"
         ]
     },
     "extra": {
