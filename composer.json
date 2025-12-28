@@ -66,6 +66,9 @@
         ],
         "pre-package-uninstall": [
             "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ],
+        "ihm": [
+            "@php artisan ide-helper:models --nowrite"
         ]
     },
     "extra": {
