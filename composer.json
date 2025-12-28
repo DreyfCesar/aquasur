@@ -70,6 +70,9 @@
         ],
         "ihm": [
             "@php artisan ide-helper:models --nowrite"
+        ],
+        "analyse": [
+            "phpstan analyse"
         ]
     },
     "extra": {
