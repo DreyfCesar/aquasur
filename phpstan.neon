@@ -1,0 +1,20 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app
+        - config
+        - database
+        - routes
+
+    level: 5
+
+    ignoreErrors:
+        # Ignora errores en migraciones antiguas si es necesario
+        # - '#Call to an undefined method Illuminate\\Database\\Query\\Builder#'
+
+    excludePaths:
+        - bootstrap/cache/*
+        - storage/*
+        - vendor/*
