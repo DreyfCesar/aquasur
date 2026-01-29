@@ -3,5 +3,7 @@
 </script>
 
 <template>
-    <Header />
+    <div class="lg:max-w-7xl mx-auto">
+        <Header />
+    </div>
 </template>
