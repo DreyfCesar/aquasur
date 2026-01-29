@@ -3,17 +3,17 @@
 </script>
 
 <template>
-    <div class="px-6 py-4 md:px-12 lg:px-20 flex items-center justify-between">
+    <div class="px-6 py-4 md:px-12 lg:px-20 flex max-sm:flex-col max-sm:gap-y-6 lg:items-center md:justify-between">
         <div>
             <Link :href="route('home')">
-                <span class="font-poppins text-4xl font-bold text-sky-600">
+                <span class="font-poppins text-3xl font-bold text-sky-600">
                     AquaSur
                 </span>
             </Link>
         </div>
         <div>
             <nav>
-                <ul class="font-poppins font-semibold flex items-center gap-x-4">
+                <ul class="font-poppins flex items-center gap-x-4 gap-y-2 flex-wrap">
                     <li>
                         <Link href="#">
                             Servicios
