@@ -1,6 +1,9 @@
 <script setup lang="ts">
     import Link from '@/Components/Link.vue';
     import {
+        FacebookIcon,
+        InstagramIcon,
+        YoutubeIcon,
         PhoneIcon,
     } from 'lucide-vue-next';
     import WhatsappIcon from '@/Components/WhatsappIcon.vue';
@@ -9,6 +12,12 @@
     const number: number = 5491122334455;
     const message: string = 'Hola, quisiera solicitar el servicio.';
     const text: string = '?text=' + encodeURIComponent(message.trim());
+
+    const socialLinks: Record<string, string> = {
+        facebook: 'https://www.facebook.com/',
+        instagram: 'https://www.instagram.com/',
+        youtube: 'https://www.youtube.com/',
+    };
 </script>
 
 <template>
@@ -20,6 +29,17 @@
                 </span>
             </Link>
             <div class="flex items-center gap-3">
+                <div class="hidden lg:flex items-center gap-3 text-blue-900 border-r border-slate-300 pr-3">
+                    <Link v-if="socialLinks?.facebook" :href="socialLinks.facebook">
+                        <FacebookIcon class="size-4" />
+                    </Link>
+                    <Link v-if="socialLinks?.instagram" :href="socialLinks.instagram">
+                        <InstagramIcon class="size-4" />
+                    </Link>
+                    <Link v-if="socialLinks?.youtube" :href="socialLinks.youtube">
+                        <YoutubeIcon class="size-5" />
+                    </Link>
+                </div>
                 <Button as="a" :href="`https://wa.me/${number}${text}`">
                     <span class="inline-flex items-center gap-2">
                         <WhatsappIcon class="size-4" />
