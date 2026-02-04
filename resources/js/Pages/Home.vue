@@ -2,6 +2,7 @@
     import Header from '@/Layouts/Header.vue';
     import Hero from '@/Components/Hero.vue';
     import Services from '@/Components/Services.vue';
+    import Prices from '@/Components/Prices.vue';
 </script>
 
 <template>
@@ -10,6 +11,7 @@
             <Header />
             <Hero />
             <Services />
+            <Prices />
         </div>
     </div>
 </template>
