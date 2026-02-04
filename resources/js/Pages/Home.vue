@@ -1,6 +1,7 @@
 <script setup lang="ts">
     import Header from '@/Layouts/Header.vue';
     import Hero from '@/Components/Hero.vue';
+    import Services from '@/Components/Services.vue';
 </script>
 
 <template>
@@ -8,6 +9,7 @@
         <div class="lg:max-w-7xl mx-auto space-y-8">
             <Header />
             <Hero />
+            <Services />
         </div>
     </div>
 </template>
