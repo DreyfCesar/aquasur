@@ -6,6 +6,7 @@
     import Request from '@/Components/Request.vue';
     import Company from '@/Components/Company.vue';
     import Contact from '@/Components/Contact.vue';
+    import Footer from '@/Components/Footer.vue';
 </script>
 
 <template>
@@ -18,6 +19,7 @@
             <Request />
             <Company />
             <Contact />
+            <Footer />
         </div>
     </div>
 </template>
