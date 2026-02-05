@@ -3,6 +3,7 @@
     import Hero from '@/Components/Hero.vue';
     import Services from '@/Components/Services.vue';
     import Prices from '@/Components/Prices.vue';
+    import Request from '@/Components/Request.vue';
 </script>
 
 <template>
@@ -12,6 +13,7 @@
             <Hero />
             <Services />
             <Prices />
+            <Request />
         </div>
     </div>
 </template>

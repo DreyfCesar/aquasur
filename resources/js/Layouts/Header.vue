@@ -59,7 +59,7 @@
             <ul class="font-poppins flex items-center gap-x-6 text-sm font-medium text-slate-700">
                 <li><Link href="#servicios" class="hover:text-sky-600">Servicios</Link></li>
                 <li><Link href="#precios" class="hover:text-sky-600">Precios</Link></li>
-                <li><Link href="#" class="hover:text-sky-600">Solicitud</Link></li>
+                <li><Link href="#solicitud" class="hover:text-sky-600">Solicitud</Link></li>
                 <li><Link href="#" class="hover:text-sky-600">Empresa</Link></li>
                 <li><Link href="#" class="hover:text-sky-600">Contacto</Link></li>
             </ul>
