@@ -61,7 +61,7 @@
                 <li><Link href="#precios" class="hover:text-sky-600">Precios</Link></li>
                 <li><Link href="#solicitud" class="hover:text-sky-600">Solicitud</Link></li>
                 <li><Link href="#empresa" class="hover:text-sky-600">Empresa</Link></li>
-                <li><Link href="#" class="hover:text-sky-600">Contacto</Link></li>
+                <li><Link href="#contacto" class="hover:text-sky-600">Contacto</Link></li>
             </ul>
         </nav>
     </header>

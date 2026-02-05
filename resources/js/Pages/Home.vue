@@ -5,6 +5,7 @@
     import Prices from '@/Components/Prices.vue';
     import Request from '@/Components/Request.vue';
     import Company from '@/Components/Company.vue';
+    import Contact from '@/Components/Contact.vue';
 </script>
 
 <template>
@@ -16,6 +17,7 @@
             <Prices />
             <Request />
             <Company />
+            <Contact />
         </div>
     </div>
 </template>
