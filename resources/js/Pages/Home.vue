@@ -4,6 +4,7 @@
     import Services from '@/Components/Services.vue';
     import Prices from '@/Components/Prices.vue';
     import Request from '@/Components/Request.vue';
+    import Company from '@/Components/Company.vue';
 </script>
 
 <template>
@@ -14,6 +15,7 @@
             <Services />
             <Prices />
             <Request />
+            <Company />
         </div>
     </div>
 </template>
