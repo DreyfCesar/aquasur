@@ -15,6 +15,7 @@ use Inertia\Inertia;
 // });
 
 Route::get('/', fn () => Inertia::render('Home'))->name('home');
+Route::get('/admin', fn () => Inertia::render('Dashboard/Index'))->name('dashboard.index');
 
 Route::get('/dashboard', function () {
     return Inertia::render('Dashboard');
